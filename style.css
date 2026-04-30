@@ -1,0 +1,138 @@
+body {
+  font-family: 'Open Sans', sans-serif;
+background: rgba(161,0,0,0.3)
+}
+
+.containerinnehåll {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 64px;
+  margin-top: -10px;
+
+}
+
+.vitarutanmitten {
+display: flex;
+flex-direction: column;
+padding: 1px;
+max-width: 1280px;
+height: 2425px;
+background: rgba(252, 252, 252, 1);
+
+}
+
+.headsabzi {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+h1 {
+  color: rgba(161, 0, 0, 1);
+  font-size: 28px;
+  font-weight: 700;
+  max-width: 1184;
+  height: 38px;
+  margin-left: 48px;
+  margin-top: 48px;
+
+}
+
+.persiskgryta {
+  display: flex;
+  background: rgba(235, 235, 235, 1);
+  padding: 16px;
+  font-size: 16px;
+  max-width: 1184;
+  gap: 10px;
+  margin-bottom: 8px;
+  margin-left: 48px;
+  margin-right: 48px;
+
+}
+
+h2 {
+  color: rgba(0, 0, 0, 1);
+  font-size: 24px;
+  margin top: 10px;
+  margin-left: 48px;
+}
+
+.ingredi {
+  font-size: 24px;
+  font-weight: 700;
+  width: 152px;
+  height: 33px;
+
+}
+
+  .görså {
+  font-size: 24px;
+  font-weight: 700;
+  width: 158px;
+  height: 33px;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  margin-left: 48px;
+}
+
+.förslag {
+  font-size: 24px;
+  font-weight: 700;
+  width: 209px;
+  height: 33px;
+  margin-top: 10px;
+  margin-bottom: -20px;
+  margin-left: 48px;
+
+}
+
+h3 {
+  color: rgba(0, 0, 0, 1);
+  font-size: 16px;
+  max-width: 311px;
+  margin-top: 10px;
+  margin-left: 48px;
+
+}
+
+ul {
+  display: flex;
+flex-direction: column;
+  font-size: 16px;
+  gap: 16px;
+  padding-left: 20px;
+  line-height: 1.6;
+  max-width: 1184px;
+  margin-left: 48px;
+}
+
+ol {
+  display: flex;
+flex-direction: column;
+  font-size: 16px;
+  gap: 16px;
+  padding-left: 20px;
+  line-height: 1.6;
+  max-width: 1184px;
+  margin-left: 48px;
+
+}
+
+.gallery {
+  display: flex;
+  flex-direction: row;
+  height: 516px;
+  gap: 1px;
+  max-width: 1184px;
+  margin: 32px 48px;
+  margin-left: 0px;
+}
+
+.gallery img {
+  width: 1160px;
+  height: 467px;
+  min-width: 300px;
+  margin-left: 50px;
+  object-fit: cover;
+}
